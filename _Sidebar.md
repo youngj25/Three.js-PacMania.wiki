@@ -1,8 +1,8 @@
 # Introduction
-# # Purpose
-# # Background
-# # Game Play
-# # Ghosts
+Purpose
+Background
+Game Play
+Ghosts
 # # Behind the Scenes
 # Architecture
 # System
