@@ -5,8 +5,8 @@
 * [Ghosts](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction#ghosts)
 * [Behind the Scenes](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction#behind-the-scenes)
 # [Architecture](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture)
-* System
-* Technology
+* [System](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture#system)
+* [Technology](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture#technology)
 # Use Cases
 # Detailed Design
 # User Interface Design
