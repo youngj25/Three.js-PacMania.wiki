@@ -2,16 +2,19 @@
 
 ## Purpose:
 
-     My objective for this project was to recreate Namaco's Pac-man for my friends and I to enjoy.
+My objective for this project was to recreate Namaco's Pac-man for my friends and I to enjoy.
 
-     This idea originated when a few of my friends and I went to Barcade in downtown New Haven, Connecticut. We enjoyed playing the 4-Player Pac-man so much that one of my friends randomly said out, “There should be an online version of this!!” That idea has become the objective of my project.
+This idea originated when a few of my friends and I went to Barcade in downtown New Haven, Connecticut. We enjoyed playing the 4-Player Pac-man so much that one of my friends randomly said out, “There should be an online version of this!!” That idea has become the objective of my project.
 
-     Develop a Multi-player Online Game for everyone to enjoy.
+Develop a Multi-player Online Game for everyone to enjoy.
 
 ## Background:
 
-The original Pac-man game was on one device (The Atari 2600) made for only one player to enjoy at a time. Over the years, various versions of the beloved Pac-man sprung up on devices such as the Super Nintendo, Nintendo 64, Gameboy, Xbox, Wii and Wii U… But never has a Pac-man game allowed for multiple players to play against each other online. There has been fan made version available online but none of them had the capabilities of allowing for multiple players to play against each other. The fan-made Pac-man games on kongregate.com  and sploder.com  offer similar ideas but still very different. In kongregate’s Pac-game there is no ghost and in the specified sploder’s Pac-game it is limited to two players, where the second player is the ghost. 
-In 2011, Namco released a multi-player Pac-man game called, “Pac-man Battle Royale” which allowed for up to four players to play at once. However, it did not have online capabilities which meant that all the players had to be in the same room at the same time. My project aims at connecting four different users, regardless of their location, into one Pac-man game where the thrills of avoiding ghost and fun of eating pellets still exist.
+The original Pac-man game was on one device (The Atari 2600) made for only one player to enjoy at a time. Over the years, various versions of the beloved Pac-man sprung up on devices such as the Super Nintendo, Nintendo 64, Gameboy, Xbox, Wii and Wii U… But never has a Pac-man game allowed for multiple players to play against each other online.
+
+There has been fan made version available online but none of them had the capabilities of allowing for multiple players to play against each other. The fan-made Pac-man games on kongregate.com  and sploder.com  offer similar ideas but still very different. In kongregate’s Pac-game there is no ghost and in the specified sploder’s Pac-game it is limited to two players, where the second player is the ghost. 
+
+In 2011, Namco released a multi-player Pac-man game called, “Pac-man Battle Royale” which allowed for up to four players to play at once. However, it did not have online capabilities which meant that all the players had to be in the same room. My project aims at connecting four different users, regardless of their location, into one Pac-man game where the thrills of avoiding ghost and fun of eating pellets still exist.
 
 ## Game Play:
 
