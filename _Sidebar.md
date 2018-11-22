@@ -7,7 +7,7 @@
 # [Architecture](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture)
 * [System](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture#system)
 * [Technology](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture#technology)
-# Use Cases
+# [Use Cases](https://github.com/youngj25/Three.js-PacMania/wiki/Use-Cases#use-cases)
 # Detailed Design
 # User Interface Design
 # Project
