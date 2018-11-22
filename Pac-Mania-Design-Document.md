@@ -1,9 +1,4 @@
-Multi-Player Pac-Man
- 
-
-By Jason A. Young
-
-
+# Pac-Mania Design Document
 
 
 
