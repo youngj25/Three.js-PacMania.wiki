@@ -7,7 +7,8 @@ This will be a client-server type of system, where the client will only send sma
 The major inputs for the Pac-man game are the user’s “Intended Directions”; these are set when the user’s selects a direction using the arrow keys on the keyboard. The inputs are then sent to the server and become their respective Pac-man’s “Intended Direction”. A flow of the information is shown in the Figure 4 above. The major outputs are the Ghosts & the players’ Pac-man destination nodes. The destination node is the next set location that the respective sprite on the client side will move towards.  
 
 The user interface will be in the form of a web page and will have a canvas that is continuously updating and redrawing the image. Being a web page, of course it’ll run on separate devices and connect through the server.  However, this was built with the idea of only four clients connecting to the server at once. 
-Technology
+
+##Technology
 
 To complete this project, I used Amazon Web Services EC2, Node.js, Express.js, Socket.io and Three.js. Amazon Web Service EC2 is a web service that allows me to host my program and make it accessible for players on different devices. Node.js is a server-side language that enables me to set up instructions and functions for the server to do and then send back to the client. I used Express.js because it is a web application framework for Node.js and since I am already with very familiar with the Three.js it seem natural to use it as well. I used Socket.io for its simplicity and fast communication between server and client.
 
