@@ -1,8 +1,10 @@
+# Introduction
+
 ## Purpose:
 
-My objective for this project was to recreate the shared joy and fun my friends and I use to Smiles entertainment arcade in Milford, Connecticut.
+My objective for this project was to recreate Namaco's Pac-man for my friends and I to enjoy.
 
-I created this Pac-man Arcade to play Arcade games together again. This idea originated one of the few opportunities my friends and I met up and decided to go to Barcade in downtown New Haven, Connecticut. We enjoyed playing the 4-Player Pac-man so much that one of my friends randomly said out, “There should be an online version of this!!” That idea has become the objective of my project.
+This idea originated when a few of my friends and I went to Barcade in downtown New Haven, Connecticut. We enjoyed playing the 4-Player Pac-man so much that one of my friends randomly said out, “There should be an online version of this!!” That idea has become the objective of my project.
 
 Develop a Multi-player Online Game for everyone to enjoy.
 
