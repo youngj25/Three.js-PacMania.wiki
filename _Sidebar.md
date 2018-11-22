@@ -1,9 +1,9 @@
 # Introduction
-Purpose
-Background
-Game Play
-Ghosts
-# # Behind the Scenes
+* Purpose
+* Background
+* Game Play
+* Ghosts
+* Behind the Scenes
 # Architecture
 # System
 # Technology
