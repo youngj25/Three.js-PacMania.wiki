@@ -4,7 +4,7 @@
 * [Game Play](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction#game-play)
 * [Ghosts](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction#ghosts)
 * [Behind the Scenes](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction#behind-the-scenes)
-# Architecture
+# [Architecture](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture)
 * System
 * Technology
 # Use Cases
