@@ -2,11 +2,11 @@
 
 ## Purpose:
 
-My objective for this project was to recreate Namaco's Pac-man for my friends and I to enjoy.
+     My objective for this project was to recreate Namaco's Pac-man for my friends and I to enjoy.
 
-This idea originated when a few of my friends and I went to Barcade in downtown New Haven, Connecticut. We enjoyed playing the 4-Player Pac-man so much that one of my friends randomly said out, “There should be an online version of this!!” That idea has become the objective of my project.
+     This idea originated when a few of my friends and I went to Barcade in downtown New Haven, Connecticut. We enjoyed playing the 4-Player Pac-man so much that one of my friends randomly said out, “There should be an online version of this!!” That idea has become the objective of my project.
 
-Develop a Multi-player Online Game for everyone to enjoy.
+     Develop a Multi-player Online Game for everyone to enjoy.
 
 ## Background:
 
