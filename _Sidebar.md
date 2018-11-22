@@ -1,4 +1,4 @@
-# Introduction
+# [Introduction](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction)
 * [Purpose](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction#purpose)
 * [Background](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction#background)
 * [Game Play](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction#game-play)
