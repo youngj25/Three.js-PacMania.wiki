@@ -1,5 +1,3 @@
-# Introduction
-
 ## Purpose:
 
 My objective for this project was to recreate the shared joy and fun my friends and I use to Smiles entertainment arcade in Milford, Connecticut.
