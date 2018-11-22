@@ -1,5 +1,5 @@
 # Introduction
-* Purpose
+* [Purpose](https://github.com/youngj25/Three.js-PacMania/wiki/Introduction#purpose)
 * Background
 * Game Play
 * Ghosts
