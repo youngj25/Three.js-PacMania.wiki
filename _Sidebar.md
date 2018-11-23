@@ -10,7 +10,10 @@
 * [Technology Problems](https://github.com/youngj25/Three.js-PacMania/wiki/II.-Architecture#technology-problems)
 * [Faceless Game Server](https://github.com/youngj25/Three.js-PacMania/wiki/II.-Architecture#faceless-game-server)
 # [Game Design](https://github.com/youngj25/Three.js-PacMania/wiki/III.-Game-Design)
-
+* [Objective](https://github.com/youngj25/Three.js-PacMania/wiki/III.-Game-Design#objective)
+* [Rules](https://github.com/youngj25/Three.js-PacMania/wiki/III.-Game-Design#rules)
+* [Ghosts](https://github.com/youngj25/Three.js-PacMania/wiki/III.-Game-Design#ghosts)
+* [Pellets/Fruits](https://github.com/youngj25/Three.js-PacMania/wiki/III.-Game-Design#pellets/fruits)
 # [Use Cases](https://github.com/youngj25/Three.js-PacMania/wiki/IV.-Use-Cases#use-cases)
 # Detailed Design
 # User Interface Design
