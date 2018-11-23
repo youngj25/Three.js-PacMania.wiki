@@ -14,7 +14,7 @@ To complete this project, it required Amazon Web Services EC2, Node.js, Express.
 
 Bootstrap and threex Dynamic Texture were used to make the project more presentable. Bootstrap enhance the design and look of the HTML webpage, while threex Dynamic Texture allowed the render of editable 2D text to the scenes that would also resize/adjust when the window resized. Then I realized that threex had a couple complications that caused issues for me. The first issue is that Three.js regarding being used as a button, where it would dynamically alter the button click radius depending the size of the screen. In most cases, even thought the button would be completely visible, the click radius would be to small for a person to activate the button. 
 
-## Technology Problems
+### Technology Problems
 
 Problems did occur when working with Three.js and threex Dynamic Texture.
 
