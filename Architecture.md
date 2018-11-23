@@ -14,8 +14,17 @@ To complete this project, it required Amazon Web Services EC2, Node.js, Express.
 
 Bootstrap and threex Dynamic Texture were used to make the project more presentable. Bootstrap enhance the design and look of the HTML webpage, while threex Dynamic Texture allowed the render of editable 2D text to the scenes that would also resize/adjust when the window resized. Then I realized that threex had a couple complications that caused issues for me. The first issue is that Three.js regarding being used as a button, where it would dynamically alter the button click radius depending the size of the screen. In most cases, even thought the button would be completely visible, the click radius would be to small for a person to activate the button. 
 
-Problems did occur when working with Three.js and threex Dynamic Texture. Trying to use Three.js click event function changed the click radius depending on the size of the window. In some cases, if the window was large enough the click radius of the button would completely vanish. A solution appeared while working on a Pong game demo to test out a new server architecture. While settings the pong paddles to incorporate the drag event function, an idea occurred that if the drag-portion of the drag event was removed and replaced with a function, it would result basically be a button. So the dragging event was changed to forced/relocate to the same position to stop the dragging. Then additionally, once the drag started, it would automatically call a function, thus solving the Three.js button problem. 
+## Problems
 
+Problems did occur when working with Three.js and threex Dynamic Texture.
+
+Trying to use Three.js click event function changed the click radius depending on the size of the window. In some cases, if the window was large enough the click radius of the button would completely vanish. A solution appeared while working on a Pong game demo to test out a new server architecture. While settings the pong paddles to incorporate the drag event function, an idea occurred that if the drag-portion of the drag event was removed and replaced with a function, it would result basically be a button. So the dragging event was changed to forced/relocate to the same position to stop the dragging. Then additionally, once the drag started, it would automatically call a function, thus solving the Three.js button problem. 
+
+The second issue was that even though threex was great for dynamic text rendering, it did not follow common text practices and would such create issues.
+
+-Cutting off words without dashes:
+From this malfunction words wo
+uld appear like this.
 
 ## Faceless Game Server
 
