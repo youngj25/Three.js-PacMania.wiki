@@ -23,8 +23,8 @@ Trying to use Three.js click event function changed the click radius depending o
 The second issue was that even though threex was great for dynamic text rendering, it did not follow common text practices and would such create issues.
 
 - Cutting off words without dashes:
-From this malfunction words wo
-uld appear like this.
+`From this malfunction words wo
+uld appear like this.'
 
 ## Faceless Game Server
 
