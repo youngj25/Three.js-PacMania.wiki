@@ -27,7 +27,7 @@ From this malfunction words wo\
 uld sometimes appear like this in-\
 stead of cutting off like this.
 
-Luckily a close associate of mine, Alex Dias, was able to look into the threex code and find a solution to the problem. This allowed me into write a presentable text for the "About", "Credts" and the "How to Play" sections.
+Luckily a close associate, Alex Dias, was able to look into the threex code and find a solution to the problem. With his changes the presentable text in the "About", "Credits" and the "How to Play" sections were possible. 
 
 ## Faceless Game Server
 
