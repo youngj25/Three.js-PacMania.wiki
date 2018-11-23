@@ -4,7 +4,7 @@
 
 ## Rules
 
-## Ghosts
+## Ghosts/AI
 
 ## Pellets/Fruits
 
