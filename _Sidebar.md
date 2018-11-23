@@ -7,6 +7,7 @@
 # [Architecture](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture)
 * [System](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture#system)
 * [Technology](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture#technology)
+* [Technology Problems](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture#technology-problems)
 * [Faceless Game Server](https://github.com/youngj25/Three.js-PacMania/wiki/Architecture#faceless-game-server)
 # [Use Cases](https://github.com/youngj25/Three.js-PacMania/wiki/Use-Cases#use-cases)
 # Detailed Design
