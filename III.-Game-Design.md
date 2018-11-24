@@ -12,7 +12,7 @@ No one is allowed to join a game that has already started.
 King - Highest Score and Survived the Longest <br>
 Winner - Survived the Longest but doesn't have the highest score <br>
 Fallen King - Has the Highest Score but has Fallen before the end <br>
-Sorry... - Additionally to dying early this player also didn't have the highest score <br>
+Sorry... - Maybe next time you'll place better.. <br>
 
 ## Ghosts/AI
 
