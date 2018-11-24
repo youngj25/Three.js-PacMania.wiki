@@ -23,14 +23,10 @@ The Three Ghosts modes are 'Scatter', 'Home' and 'Chase'.
 When the Ghosts mode is set to 'Scatter', the ghosts will randomly transverse the game level. In simple terms, wandering around without any real aim/target. As previously noted, in 'Scatter' mode ghosts are randomly added into the game level. While developing and testing, many players didn't notice when a ghost would slip in to the game at this mode, until it was too late. Every time 'Scatter' mode is activated the countdown to an additional ghost decreases and when it hits zero, another ghost is then created and the countdown is set to random number. 
 #### Home
 Every Ghosts has a corner of the game level, that they call home. As shown in the Picture, Blinky's home is the top right corner of the border, Pinky's home is the top left corner, Inky's home is the bottom left corner and Clyde's home is the bottom right corner. When the Ghost modes is set to 'Home', every ghost go towards there home and circles there home until the mode is changed. 
-
-
-
-
-
-There are 
-
+### Chase
+For 'Chase' mode, each ghosts is assigned a target player and will attempt to capture their respective target player. However, how the ghosts attempt this feat, depends on the type of ghost it is.
 #### Blinky
+Blinky has always been known to be the most aggressive ghost of the bunch. A behavior that has been implemented into this version as well.  
 #### Pinky
 #### Inky
 #### Clyde
