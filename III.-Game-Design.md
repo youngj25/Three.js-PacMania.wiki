@@ -9,10 +9,10 @@ So even if a client may strongly believe there opponent lost first, if the serve
 If a client disconnects during a game, they automatically surrender, which means they lost.
 No one is allowed to join a game that has already started. 
 
-King - Highest Score and Survived the Longest
-Winner - Survived the Longest but doesn't have the highest score
-Fallen King - Has the Highest Score but has Fallen before the end
-Sorry... - Additionally to dying early this player also didn't have the highest score
+King - Highest Score and Survived the Longest <br>
+Winner - Survived the Longest but doesn't have the highest score <br>
+Fallen King - Has the Highest Score but has Fallen before the end <br>
+Sorry... - Additionally to dying early this player also didn't have the highest score <br>
 
 ## Ghosts/AI
 
