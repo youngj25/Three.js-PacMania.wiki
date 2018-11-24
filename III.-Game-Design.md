@@ -42,13 +42,25 @@ The Pellets/Super Pellets
 
 Inspired by Nintendo  giving the Pac-man character unique properties to the fruits in Super Smash Brothers. The fruits in this game have their own properties as well. 
 
-### Apple
-### Banana
-### Cherry
-### Grape
-### Orange
-### Pear
-### Pretzel
-### Strawberry
+### Apple - 50
+### Banana - 10
+### Cherry - 100
+### Grape - 200
+### Orange - 250
+### Pear - 50
+### Pretzel - 50
+### Strawberry - 150
+
+### Here's a table cheat sheet for the fruits properties:
+| Fruit      | Points/Worth | Effects                              |
+| -----------|:------------:| ------------------------------------:|
+| Apple      | *50*         | No Effect                            |
+| Banana     | *10*         | Speed Increase & Density Decrease    |
+| Cherry     | *100*        | No Effect                            |
+| Grape      | *200*        | Speed Increase & Lose Control of Pac |
+| Orange     | *250*        | Speed Decrease & Density Increase    |
+| Pear       | *50*         | TBD                                  |
+| Pretzel    | *50*         | TBD                                  |
+| Strawberry | *150*        | TBD                                  |
 
 
