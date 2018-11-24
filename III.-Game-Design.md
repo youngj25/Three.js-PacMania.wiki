@@ -53,7 +53,7 @@ Inspired by Nintendo  giving the Pac-man character unique properties to the frui
 
 ### Here's a table cheat sheet for the fruits properties:
 | Fruit      | Points/Worth | Fruit Effects on the Pac Characters  |
-| -----------|:------------:| ------------------------------------:|
+| -----------|:------------:| :---------------------------------------:|
 | Apple      | *50*         | No Effect                            |
 | Banana     | *10*         | Speed Increase & Density Decrease    |
 | Cherry     | *100*        | No Effect                            |
