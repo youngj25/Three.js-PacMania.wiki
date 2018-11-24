@@ -43,14 +43,22 @@ The Pellets/Super Pellets
 
 Inspired by Nintendo  giving the Pac-man character unique properties to the fruits in Super Smash Brothers. The fruits in this game have their own properties as well. 
 
-### Apple - 50
+### Apple
+The red Apple is a simple low reward fruit. A player will gain 50 points for eating an Apple. There is no fruit effect, this is a safe fruit... for now.
 ### Banana - 10
+If you want speed, this is the fruit for you. Pac-man speed will double when this 10 point fruit is consumed. Perfect for when you need a quick escape or see a potential victory bump. Just be careful, because your will be reduced density.
 ### Cherry - 100
+Cherries are simply high reward fruits. A player will gain 350 points for eating a Cherry. There is no fruit effect for cherries, it simply just gives you a lot of points. 
 ### Grape - 200
+Pac-mans are surprising very light-weight and this fruit is enough for the yellow munchers to becomes drunk. The Grapes are definitely the most interesting fruits in the bunch. You do get a slight speed boost, but the price is that you'll lose all control of this drunkard.
 ### Orange - 250
+The Plump Dense Orange fills you up and slows you down. The Pac-mans character slows down to 60% of the thier base speed. This many seem like it could be self-destructive, but used correctly, and this fruit can win you the game. 
 ### Pear - 50
+The Pear/Melon gives you 50 points but the fruit effect is TBD.
 ### Pretzel - 50
+The Pretzel gives you 50 points but the fruit effect is TBD.
 ### Strawberry - 150
+The Strawberry gives you 150 points but the fruit effect is TBD.
 
 ### Here's a table cheat sheet for the fruits properties:
 | Fruit      | Points/Worth | Fruit Effects on the Pac Characters  |
