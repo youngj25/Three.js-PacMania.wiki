@@ -19,6 +19,14 @@ Additionally, to keep the game challenging and to increase the difficulty in the
 
 ### 4 Ghost Modes
 
+The 4 Ghosts modes are 'Scatter', 'Home', 'Dead' and 'Chase'. 
+
+#### Scatter
+When the Ghosts mode is set to 'Scatter', the ghosts will randomly transverse the game level. In simple terms, wandering around without any real aim/target. As previously noted, in 'Scatter' mode ghosts are randomly added into the game level. While developing and testing, many players didn't notice when a ghost would slip in to the game at this mode, until it was too late. Every time 'Scatter' mode is activated the countdown to an additional ghost decreases and when it hits zero, another ghost is then created and the countdown is set to random number. 
+#### Home
+
+
+
 There are 
 
 #### Blinky
