@@ -9,6 +9,11 @@ So even if a client may strongly believe there opponent lost first, if the serve
 If a client disconnects during a game, they automatically surrender, which means they lost.
 No one is allowed to join a game that has already started. 
 
+King - Highest Score and Survived the Longest
+Winner - Survived the Longest but doesn't have the highest score
+Fallen King - Has the Highest Score but has Fallen before the end
+Sorry... - Additionally to dying early this player also didn't have the highest score
+
 ## Ghosts/AI
 
 Ghosts play a major part in Pac-man, and having them remain a threat in this new larger spread out version of Pac-man was always part of the main focus. With a large amount of room and the number of players increased to 4, it would be difficult for the four ghosts to chase and capture them. Honestly, it some cases the game would simply become a bore. So to keep the ghost threatening, the game starts with the four ghosts (Blinky, Pinky, Inky and Clyde) coming out into the maze. In the original game, Blinky would initially come out and the rest would queue out one at a time after some time as has passed. 
