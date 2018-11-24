@@ -9,21 +9,22 @@ So even if a client may strongly believe there opponent lost first, if the serve
 If a client disconnects during a game, they automatically surrender, which means they lost.
 No one is allowed to join a game that has already started. 
 
-
 ## Ghosts/AI
 
 Ghosts play a major part in Pac-man, and having them remain a threat in this new larger spread out version of Pac-man was always part of the main focus. With a large amount of room and the number of players increased to 4, it would be difficult for the four ghosts to chase and capture them. Honestly, it some cases the game would simply become a bore. So to keep the ghost threatening, the game starts with the four ghosts (Blinky, Pinky, Inky and Clyde) coming out into the maze. In the original game, Blinky would initially come out and the rest would queue out one at a time after some time as has passed. 
 
+Additionally, to keep the game challenging and to increase the difficulty in the latter stages of the game; random ghost will appear every now and then. When the game is initialized a random number is set for the Ghost Addition countdown, this countdown decreases by one every time the ghosts goes into 'Scatter' mode. Scatter mode is one of the three status that affect a ghost behavior. 
 
-Additionally, to keep the game challenging and to increase the difficulty in the latter stages of the game; random ghost will appear every now and then. When the game is initialized a random number is set for the Ghost Addition countdown, this countdown decreases by one every time the ghosts goes into 'Scatter' mode. Scatter mode is one of the four status that affect a ghost behavior. 
+### Three Ghost Modes
 
-### 4 Ghost Modes
-
-The 4 Ghosts modes are 'Scatter', 'Home', 'Dead' and 'Chase'. 
+The Three Ghosts modes are 'Scatter', 'Home' and 'Chase'. 
 
 #### Scatter
 When the Ghosts mode is set to 'Scatter', the ghosts will randomly transverse the game level. In simple terms, wandering around without any real aim/target. As previously noted, in 'Scatter' mode ghosts are randomly added into the game level. While developing and testing, many players didn't notice when a ghost would slip in to the game at this mode, until it was too late. Every time 'Scatter' mode is activated the countdown to an additional ghost decreases and when it hits zero, another ghost is then created and the countdown is set to random number. 
 #### Home
+Every Ghosts has a corner of the game level, that they call home. As shown in the Picture, Blinky's home is the top right corner of the border, Pinky's home is the top left corner, Inky's home is the bottom left corner and Clyde's home is the bottom right corner. When the Ghost modes is set to 'Home', every ghost go towards there home and circles there home until the mode is changed. 
+
+
 
 
 
