@@ -25,7 +25,9 @@ There are four types of ghosts in Pac-man, (Blinky, Pinky, Inky & Clyde) and the
 ### Blinky
 ![alt text](https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Blinky/BlinkyR1.png?raw=true)
 
-<img align="center" width="100" height="100" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Blinky/BlinkyR1.png">
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Blinky/BlinkyR1.png?raw=true">
+</p>
 
 Blinky, the red ghost, has always been the most aggressive ghost. It will always take the most direct route (without turning around) to get to its target. So, when Blinky uses the A* algorithm, its sets the destination/goal node as the target current location and finds the fastest route to its goal.
 
