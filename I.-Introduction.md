@@ -33,9 +33,18 @@ Blinky, the red ghost, has always been the most aggressive ghost. It will always
 <img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Pinky/PinkyR1.png?raw=true">
 </p>
 Pinky  is the pink ghost; whose original name means “ambusher”. It will always take an indirect route to not chase the target player but meet the target player a few steps in the future. If Blinky and Pinky had the same target player, Blinky would chase the player around the map and Pinky would see which direction the player was going and where it will be if it continued its course. Then Pinky would use the A* algorithm to find the fastest route to “Ambush” the player at that predicted location. 
-	Inky, the blue ghost is set to chase the targeted player in an unusual matter. Inky will try to force the player node into a wall or corner by approaching from the center of the map then aiming for several nodes in front of where the Pac-man player is located.  If this location goes into a wall or in an inaccessible area, Inky will randomly change the location and aim for a nearby node instead using A*. 
-	Clyde1, the orange ghost, will chase the targeted player as aggressively as Blinky until the player is too close and then Clyde, whenever possible, will try to avoid that target player. If the player stops at a location which isn’t a one way, Clyde will then approach but will always turn in a different direction before impact. Therefore, Clyde does not essentially chase player but actually push them into bad situations and then leaves once he gets too close. So, it also uses A* to get to the player location as fast as possible and then when it is nearby, it uses a random node location to run divert confrontation. 
-	All four of these Ghosts uses the A* algorithm to eliminate their selected targets in their very own unique way. 
+### Inky
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Inky/InkyR1.png?raw=true">
+</p>
+Inky, the blue ghost is set to chase the targeted player in an unusual matter. Inky will try to force the player node into a wall or corner by approaching from the center of the map then aiming for several nodes in front of where the Pac-man player is located.  If this location goes into a wall or in an inaccessible area, Inky will randomly change the location and aim for a nearby node instead using A*.
+### Clyde
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Clyde/ClydeR1.png?raw=true">
+</p>
+Clyde, the orange ghost, will chase the targeted player as aggressively as Blinky until the player is too close and then Clyde, whenever possible, will try to avoid that target player. If the player stops at a location which isn’t a one way, Clyde will then approach but will always turn in a different direction before impact. Therefore, Clyde does not essentially chase player but actually push them into bad situations and then leaves once he gets too close. So, it also uses A* to get to the player location as fast as possible and then when it is nearby, it uses a random node location to run divert confrontation. 
+
+All four of these Ghosts uses the A* algorithm to eliminate their selected targets in their very own unique way. 
 
 ## Behind the Scenes:
 
