@@ -33,11 +33,13 @@ Blinky, the red ghost, has always been the most aggressive ghost. It will always
 <img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Pinky/PinkyR1.png?raw=true">
 </p>
 Pinky  is the pink ghost; whose original name means “ambusher”. It will always take an indirect route to not chase the target player but meet the target player a few steps in the future. If Blinky and Pinky had the same target player, Blinky would chase the player around the map and Pinky would see which direction the player was going and where it will be if it continued its course. Then Pinky would use the A* algorithm to find the fastest route to “Ambush” the player at that predicted location. 
+
 ### Inky
 <p align="center">
 <img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Inky/InkyR1.png?raw=true">
 </p>
 Inky, the blue ghost is set to chase the targeted player in an unusual matter. Inky will try to force the player node into a wall or corner by approaching from the center of the map then aiming for several nodes in front of where the Pac-man player is located.  If this location goes into a wall or in an inaccessible area, Inky will randomly change the location and aim for a nearby node instead using A*.
+
 ### Clyde
 <p align="center">
 <img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Clyde/ClydeR1.png?raw=true">
