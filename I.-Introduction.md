@@ -47,7 +47,7 @@ Pinky is the pink ghost; whose original name means “ambusher”. It will alway
 <p align="center">
 <img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Inky/InkyR1.png?raw=true">
 </p>
-Inky, the blue ghost is set to chase the targeted player in an unusual matter. Inky will try to force the player node into a wall or corner by approaching from the center of the map then aiming for several nodes in front of where the Pac-man player is located.  If this location goes into a wall or in an inaccessible area, Inky will randomly change the location and aim for a nearby node instead using A*.
+In the classic Game of Pac-man Inky, the blue ghost, chases the targeted player in an unusual matter. It uses both Blinky and Pac-man positioning to decide on a target location instead of Pac-man which make it very difficult to predict how Inky will move. Which is why Inky original name, “whimsical” makes sense. But for a similar reason to Pinky, to stop multiple Inkys from bunching up together like Blinky; Inky targeting node will be changed. Inky will now randomly aim for a node that is located within 4 blocks of the targeted player.
 
 ### Clyde
 <p align="center">
@@ -56,6 +56,8 @@ Inky, the blue ghost is set to chase the targeted player in an unusual matter. I
 In the classic game, Clyde, the orange ghost, will chase Pac-man the same way Blinky does until Pac-man is within a certain range of Pac-man, then it will run towards home and try again once it’s out of range. For a ghost to have this kind of such inconsistency on such a large maze will mean you’ll literally have to just. On this enlarged map, the players would never have to worry about Clyde, because it will rare for the players to entrapped by Clyde or simply impossible. So, to accommodate, Clyde looks at all the nodes that are within 6 blocks of the target Pac-man and then randomly choose a node and pursues. Often this will result with Clyde going to bizarre locations on that map, but at times it will provide additional support in entrapping the target player. 
 
 All four of these Ghosts uses the A* algorithm to eliminate their selected targets in their very own unique way. 
+
+Ghost Additional Information Source: http://gameinternals.com/post/2072558330/understanding-pac-man-ghost-behavior
 
 ## Behind the Scenes:
 
