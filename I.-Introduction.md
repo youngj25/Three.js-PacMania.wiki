@@ -20,7 +20,15 @@ The objective of this is game is to survive longer than the other Pac-man player
 
 ## Ghosts:
 
-There are four types of ghosts in Pac-man, (Blinky, Pinky, Inky & Clyde) and these ghosts spend their entire time traversing the game level. However, how they traverse the map greatly depends on the server’s ghosts setting. There are three different settings that change randomly throughout the course of the game and they are “Scatter”, “Go Home” and “Chase”.  When the ghost setting is set to “Scatter”, all ghosts randomly moves through the level, not aiming for any location or player, but pursues any available directions. When the ghost setting is set to “Go Home”, each Ghost goes to their respective corners of the level and encircles that area. All four ghosts can be seen encircling their respective corners in the image, Figure 1. However, when the ghost setting is set to “Chase”, the ghosts behaves in their own unique way and take on different strategies to eliminate their target. They will randomly lock onto a player and chase that player until the setting is changed or until that player has been removed. If a player being chased by a ghost is removed, it will randomly chase another player and pursuit continues. What is amazing about their unique method of pursuing a player is that they all use the same search algorithm, A*, to find their target. 
+There are four types of ghosts in Pac-man, (Blinky, Pinky, Inky & Clyde) and these ghosts spend their entire time traversing the game level. However, how they traverse the map greatly depends on the server’s ghosts setting. There are three different settings that change randomly throughout the course of the game and they are “Scatter”, “Go Home” and “Chase”.  When the ghost setting is set to “Scatter”, all ghosts randomly moves through the level, not aiming for any location or player, but pursues any available directions.
+
+When the ghost setting is set to “Go Home”, each Ghost goes to their respective corners of the level and encircles that area. All four ghosts can be seen encircling their respective corners in the image. This is visible in the image below.
+
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/Github_Wiki/ghostHome.png?raw=true">
+</p>
+
+However, when the ghost setting is set to “Chase”, the ghosts behaves in their own unique way and take on different strategies to eliminate their target. They will randomly lock onto a player and chase that player until the setting is changed or until that player has been removed. If a player being chased by a ghost is removed, it will randomly chase another player and pursuit continues. What is amazing about their unique method of pursuing a player is that they all use the same search algorithm, A*, to find their target. 
 
 ### Blinky
 <p align="center">
