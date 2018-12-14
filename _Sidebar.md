@@ -2,8 +2,6 @@
 * [Purpose](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction#purpose)
 * [Background](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction#background)
 * [Game Play](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction#game-play)
-* [Ghosts](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction#ghosts)
-* [Behind the Scenes](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction#behind-the-scenes)
 
 # [Architecture](https://github.com/youngj25/Three.js-PacMania/wiki/II.-Architecture)
 * [System](https://github.com/youngj25/Three.js-PacMania/wiki/II.-Architecture#system)
