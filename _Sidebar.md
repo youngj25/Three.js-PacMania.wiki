@@ -1,7 +1,7 @@
 # [Introduction](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction)
 * [Purpose](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction#purpose)
 * [Background](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction#background)
-* [Game Play](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction#game-play)
+* [Game Objective](https://github.com/youngj25/Three.js-PacMania/wiki/I.-Introduction#game-objective)
 
 # [Architecture](https://github.com/youngj25/Three.js-PacMania/wiki/II.-Architecture)
 * [System](https://github.com/youngj25/Three.js-PacMania/wiki/II.-Architecture#system)
