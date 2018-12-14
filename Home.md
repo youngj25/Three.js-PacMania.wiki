@@ -23,7 +23,7 @@ The objective of this project is to develop a web application that allow up to f
 * [Rules](https://github.com/youngj25/Three.js-PacMania/wiki/III.-Game-Design#rules)
 
 * [Ghosts/AI](https://github.com/youngj25/Three.js-PacMania/wiki/III.-Game-Design#ghostsai)
-* * The differences between the Ghost interaction in this version versus the classic Pac-man game. 
+* * * The differences between the Ghost interaction in this version versus the classic Pac-man game. 
 
 * [Pellets/Fruits](https://github.com/youngj25/Three.js-PacMania/wiki/III.-Game-Design#pelletsfruits)
 
