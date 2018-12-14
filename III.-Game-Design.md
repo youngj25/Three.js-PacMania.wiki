@@ -97,9 +97,9 @@ The Plump Dense Orange fills you up and slows you down. The Pac-mans character s
 ### Pear - 50
 The Pear/Melon gives you 50 points but the fruit effect is TBD.
 ### Pretzel - 50
-The Pretzel gives you 50 points but the fruit effect is TBD.
+The Pretzel gives you 50 points but the fruit effect is that all ghosts will immediately stop there current action and run home. The ghost settings will immediately be set to 'Home' with a set countdown. 
 ### Strawberry - 150
-The Strawberry gives you 150 points but the fruit effect is TBD.
+The Strawberry gives you 150 points but the fruit effect is that Ghosts will immediately start chasing after the player who ate the fruit. The ghost settings will immediately be set to 'Chase' with an extended countdown. 
 
 ### Here's a table cheat sheet for the fruits properties:
 | Fruit      | Points/Worth | Fruit Effects on the Pac Characters  |
@@ -110,7 +110,7 @@ The Strawberry gives you 150 points but the fruit effect is TBD.
 | Grape      | *200*        | Speed Increase & Lose Control of Pac |
 | Orange     | *250*        | Speed Decrease & Density Increase    |
 | Pear       | *50*         | TBD                                  |
-| Pretzel    | *50*         | TBD                                  |
-| Strawberry | *150*        | TBD                                  |
+| Pretzel    | *50*         | Repels Ghosts and send them Home     |
+| Strawberry | *150*        | Attract Ghosts to the Players        |
 
 
