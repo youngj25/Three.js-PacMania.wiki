@@ -41,11 +41,7 @@ stead of cutting off like this.
 
 Luckily a close associate, Alex Dias, was able to look into the threex code and find a solution to the problem. With his changes the presentable text in the "About", "Credits" and the "How to Play" sections were possible. 
 
-## Faceless Game Server
-
-Once the Game has started the server will constantly update the state of the game and broadcast it to active clients. The server takes the available data provided ('Intended Direction', 'Direction', x location and y location) and then uses that to process the state of the game after one step. Clients/players can only make indirect actions to the Game Server, which would only be accounted for under special circumstances. The Clients only have access to their respective Pac-man's 'Intended Direction' variable. The 'Intended Direction' is the direction that you want the Pac-man character to go, but the server will only allow for the Pac-man character to go in this direction when and if it's available. 
-
-## Behind the Scenes:
+## Client-Server System:
 
 This may all seem to be relatively simple but there is much precise details and strategies occurring behind the scenes. The main thing to be understood is that the server on Amazon Web Service EC2 runs and manages the game. Only bare minimum work is performed on the client side, which allows for the client to display the results faster and give an appearance of synchronous gameplay among all clients. The client sends their intended action using the arrow keys and then emit the event to the server.
 
