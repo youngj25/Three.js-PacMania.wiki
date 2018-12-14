@@ -21,4 +21,4 @@
 
 # [Project](https://github.com/youngj25/Three.js-PacMania/wiki/VI.-Project)
 * [Still Needs Work](https://github.com/youngj25/Three.js-PacMania/wiki/VI.-Project#still-needs-work)
-* [Future Possibilities]()
+* [Future Possibilities](https://github.com/youngj25/Three.js-PacMania/wiki/VI.-Project#future-possibilities)
