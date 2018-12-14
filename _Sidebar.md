@@ -17,8 +17,6 @@
 
 # [Use Cases](https://github.com/youngj25/Three.js-PacMania/wiki/IV.-Use-Cases#use-cases)
 
-# Detailed Design
-
 # User Interface Design
 
 # Project
