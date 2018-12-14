@@ -2,25 +2,37 @@
 
 ## System
 
-This will be a client-server type of system, where the client will only send smalls bits of information for the server to fully process the game and then sending back the results to be displayed to the client. The platform for this project will be web browsers, but it was made with the intensions of running on the web browser Google Chrome.  For the Multiplayer Pac-man Game, a mouse and the keyboard’s arrow keys are required, but for the other two games, Flappy Bird and Dominoes, it can be played on any touch screen device.
+This will be a client-server type of system, where the client(s) sends smalls bits of information to the server (the ‘Intended Direction’) to the server. The server then processes that information and will broadcast the processed data back out to the client(s). The platform for this project will be web browsers, but it was made with the intentions of running on specifically ‘Google Chrome’ browser.
+ 
+There are 5 controls options for the game as well. On the keyboard you can use the arrow keys, the number pad or even the keys ‘w’, ‘a’, ‘s’ and ‘d’. For players that have might have difficulties operating with keyboards, an xBox controller can also be used as an alternative control. Additional to the keyboard controls and the xBox controller, a player on a mobile device can use the touch screen button to operate their Pac-man sprites. The following pictures displays the touchscreen buttons.  
 
-The major inputs for the Pac-man game are the user’s “Intended Directions”; these are set when the user’s selects a direction using the arrow keys on the keyboard. The inputs are then sent to the server and become their respective Pac-man’s “Intended Direction”. A flow of the information is shown in the Figure 4 above. The major outputs are the Ghosts & the players’ Pac-man destination nodes. The destination node is the next set location that the respective sprite on the client side will move towards.  
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/Controls4.png?raw=true">
+</p>
 
-The user interface will be in the form of a web page and will have a canvas that is continuously updating and redrawing the image. Being a web page, of course it’ll run on separate devices and connect through the server.  However, this was built with the idea of only four clients connecting to the server at once. 
+The major inputs for the Pac-man game are the player’s “Intended Directions”; these are set when the player selects a direction using one of the control options. The inputs are then sent to the server and become their respective Pac-man’s “Intended Direction”. The major outputs are the game state data which includes information on all the Ghosts, Pac-men, Pellets and fruits.
+
+The user interface will be in the form of a web page and will have a canvas that is continuously updating and redrawn with an image of the updated game state. Being a web page, of course it’ll run on separate devices and connect through the server. However, this was built with the idea of with up to four clients connecting to the server at once.
+
 
 ## Technology
 
-To complete this project, it required Amazon Web Services EC2, Node.js, Express.js, Socket.io and Three.js. Amazon Web Service EC2 is a web service that allows me to host programs and make it accessible for players on different devices. Node.js is a server-side language that enables me to set up instructions and functions for the server to do and then send back to the client. Express.js because it is a Node.js framework and it makes working with Node.js easier/simplier. Socket.io for its simplicity and fast communication between server and client. Three.js because of prior familiarity and excellent graphic rendering. 
+To complete this project, it required Amazon Web Services EC2, Node.js, Express.js, Socket.io and Three.js. Amazon Web Service EC2 is a web service that allows me to host programs and make it accessible for players on different devices. Node.js is a server-side language that enables me to set up instructions and functions for the server to do and then send back to the client. Express.js because it is a Node.js framework and it makes working with Node.js easier/simpler. Socket.io for its simplicity and fast communication between server and client. Three.js because of prior familiarity and excellent graphic rendering.
 
-Bootstrap and threex Dynamic Texture were used to make the project more presentable. Bootstrap enhance the design and look of the HTML webpage, while threex Dynamic Texture allowed the render of editable 2D text to the scenes that would also resize/adjust when the window resized. Then I realized that threex had a couple complications that caused issues for me. The first issue is that Three.js regarding being used as a button, where it would dynamically alter the button click radius depending the size of the screen. In most cases, even thought the button would be completely visible, the click radius would be to small for a person to activate the button. 
+Bootstrap and threex Dynamic Texture were used to make the project more presentable. Bootstrap enhances the design and look of the HTML webpage, while threex Dynamic Texture allowed the render of editable 2D text to the scenes that would also resize/adjust when the window resized. Then I realized that threex had a couple complications that caused issues for me. The first issue is that Three.js regarding being used as a button, where it would dynamically alter the button click radius depending the size of the screen. In most cases, even though the button would be completely visible, the click radius would be too small for a person to activate the button.
 
 ### Technology Problems
 
-Problems did occur when working with Three.js and threex Dynamic Texture.
+Problems did occur when working with Three.js and threex Dynamic Texture. Starting with Three.js, there are several note worthy problems that I came across while working with this framework for the client side. 
 
-Trying to use Three.js click event function changed the click radius depending on the size of the window. In some cases, if the window was large enough the click radius of the button would completely vanish. A solution appeared while working on a Pong game demo to test out a new server architecture. While settings the pong paddles to incorporate the drag event function, an idea occurred that if the drag-portion of the drag event was removed and replaced with a function, it would result basically be a button. So the dragging event was changed to forced/relocate to the same position to stop the dragging. Then additionally, once the drag started, it would automatically call a function, thus solving the Three.js button problem. 
+#### Button
 
-The second issue was that even though threex was great for dynamic text rendering, it did not follow common text practices and would such create issues.
+In Three.js the button function is unreliable and depends on the size of the window. If the width of the window is to wide, then the click radius (the area to activate the button function) because very narrow and almost impossible to activate. The first attempt to solve this issue was to attempt using HTML text and clickOn function as a substitute to the buttons. This was a good attempt because the buttons worked but the HTML text wouldn’t stay in line with the canvas if the screen was resized. My second attempt was discovered accidently while experimenting with the drag events in Three.js.  The even works perfectly and gives complete control to the developer by providing three states of a drag event. ‘Drag Start’, ‘Dragging’ and ‘Drag End’. By making the object being dragged have a button function in the ‘Drag Start’ function and then forcing the object back to its original location in the ‘Dragging’ state. This fully fixed all the buttons issues completely as well as allowed anything to become a button. I was able to load images and make them buttons or even make meshes from three.js into buttons, as an example the ‘Touch Screen Button’.
+
+
+#### Text
+
+So, rendering text in Three.js is for some reason very complicated and difficult to display in the scene. Again, the first attempted to solve this by using HTML text but a problem occurred, especially for sections with a lot of text (the About Section), that the HTML text would often overflow the canvas and look strange. Another attempt pre-making the text as images and then loading the images. However, this caused problem regarding constant spell check updates and such which lead to a long tedious process of changing the text. Finally, after some research I came upon threex Dynamic Texture which adds the functionality of text to three.js. This was great except that it didn’t follow common text practices and would create issues. 
 
 > **Example:** Cutting off words without dashes\
 From this malfunction words wo\
