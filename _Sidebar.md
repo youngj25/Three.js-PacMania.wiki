@@ -20,6 +20,5 @@
 # [User Interface Design](https://github.com/youngj25/Three.js-PacMania/wiki/V.-User-Interface-Design)
 
 # Project
-* Beginning of this Project
 * Still Needs Work
 * Future Possibilities
