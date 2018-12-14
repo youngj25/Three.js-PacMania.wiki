@@ -30,11 +30,52 @@ When the Ghosts mode is set to 'Scatter', the ghosts will randomly transverse th
 Every Ghosts has a corner of the game level, that they call home. As shown in the Picture, Blinky's home is the top right corner of the border, Pinky's home is the top left corner, Inky's home is the bottom left corner and Clyde's home is the bottom right corner. When the Ghost modes is set to 'Home', every ghost go towards there home and circles there home until the mode is changed. 
 ### Chase
 For 'Chase' mode, each ghosts is assigned a target player and will attempt to capture their respective target player. For this version of the game, we will be using A* algorithm for each ghost to find their respective target. However, how the ghosts attempt this feat, depends on the type of ghost it is.
-#### Blinky
-Blinky has always been known to be the most aggressive ghost of the bunch. A behavior that has been implemented into this version as well.  When 'Chase' mode is active, Blinky will aim directly for his targeted player and won't give up until the target is eliminated or the mode is changed. 
-#### Pinky
-#### Inky
-#### Clyde
+
+## Ghosts:
+
+There are four types of ghosts in Pac-man, (Blinky, Pinky, Inky & Clyde) and these ghosts spend their entire time traversing the game map. However, how they traverse the map greatly depends on the server’s ghosts setting. There are three different settings that change randomly throughout the course of the game and they are “Scatter”, “Go Home” and “Chase”. When the ghost setting is set to “Scatter”, all ghosts randomly moves throughout the map, not aiming for any location or player, but randomly going in any available directions. 
+
+When the ghost setting is set to “Go Home”, each Ghost goes to their respective corners of the level and encircles that area. All four ghosts can be seen encircling their respective corners in the image. This is visible in the image below.
+
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/Github%20Wiki/ghostHome.png?raw=true">
+</p>
+
+However, when the ghost setting is set to “Chase”, then each ghost behaves in their own unique way and take on different strategies to eliminate their target. They will randomly lock onto a player and chase that player until the setting is changed or until that player has been removed. If a player being chased by a ghost is removed, it will randomly chase another player and the pursuit continues. What is amazing about their unique method of pursuing a player is that they all use the same search algorithm, A*, to find their target. For this game, the ghost behavior in “Chase” will be slightly different from the classic game to ensure a better game experience for the player. This game doesn’t only have four ghosts, but multiple numbers of the same ghosts. So, to prevent the ghosts constantly following behind Pac-man in this enlarged map, the original ghosts AI will be altered for most of the ghosts.
+
+### Blinky
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Blinky/BlinkyR1.png?raw=true">
+</p>
+Blinky, the red ghost, has always been the most aggressive ghost. It will always take the most direct route (without turning around) to get to its target. In the classic game of Pac-man, Blinky will always go directly for Pac-man taking the shortest path possible. For this variation of the game, Blinky aggressive approach will remain the same. When the ghost setting is changed to “Chase,” Blinky uses the A* algorithm to find the shortest path to the target player current node location and finds the fastest route to its goal. Although this mean that in cases with multiple Blinky, they will group up together on the shortest path with no variety whatsoever. This will be allowed to keep Blinky as the most aggressive ghost in the game. 
+
+### Pinky
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Pinky/PinkyR1.png?raw=true">
+</p>
+Pinky is the pink ghost; whose original name means “ambusher”. It will always take an indirect route to not chase the target player but meet the target player a few steps in the future. If Blinky and Pinky had the same target player, Blinky would chase the player around the map and Pinky would see which direction the player was going and where it will be if it continued its course. In the classic Pac-man game, Pinky would target the node location two ahead of where the target player currently was, to “Ambush” the player. But keeping this idea for the enlarged map, would often time cause the multiple Pinky ghosts to bunch together like the Blinky ghosts. For this game, Pinky, in “Chase” mode, will look at all the nodes with 3 squares of the target Pac-man current node location. Then randomly select one of those nodes locations and then use A* algorithm to find the shortest path there. Yes, at times it may lock onto Pac-man current location and chase it like Blinky, but most often it causes Pinky to approach the Pac-man character from an unforeseeable angle and cause the Player to make panic choices. At the end of this Ghost section will be a image demonstrating Pinky Sectional search.
+
+### Inky
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Inky/InkyR1.png?raw=true">
+</p>
+In the classic Game of Pac-man Inky, the blue ghost, chases the targeted player in an unusual matter. It uses both Blinky and Pac-man positioning to decide on a target location instead of Pac-man which make it very difficult to predict how Inky will move. Which is why Inky original name, “whimsical” makes sense. But for a similar reason to Pinky, to stop multiple Inkys from bunching up together like Blinky; Inky targeting node will be changed. Inky will now randomly aim for a node that is located within 4 blocks of the targeted player. At the end of this Ghost section will be a image demonstrating Inky Sectional search.
+
+### Clyde
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/OriginalSprites/Ghosts/Clyde/ClydeR1.png?raw=true">
+</p>
+In the classic game, Clyde, the orange ghost, will chase Pac-man the same way Blinky does until Pac-man is within a certain range of Pac-man, then it will run towards home and try again once it’s out of range. For a ghost to have this kind of such inconsistency on such a large maze will mean you’ll literally have to just. On this enlarged map, the players would never have to worry about Clyde, because it will rare for the players to entrapped by Clyde or simply impossible. So, to accommodate, Clyde looks at all the nodes that are within 6 blocks of the target Pac-man and then randomly choose a node and pursues. Often this will result with Clyde going to bizarre locations on that map, but at times it will provide additional support in entrapping the target player. At the end of this Ghost section will be a image demonstrating Clyde Sectional search.
+
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/Github%20Wiki/sections.png?raw=true">
+</p>
+
+All four of these Ghosts uses the A* algorithm to eliminate their selected targets in their very own unique way. 
+
+Ghost Additional Information Source: http://gameinternals.com/post/2072558330/understanding-pac-man-ghost-behavior
+
+
 
 
 
