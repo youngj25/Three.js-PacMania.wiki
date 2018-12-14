@@ -1,6 +1,6 @@
 # Use Cases
 
-In this client-Server game, the client is very limited in what they can do. Therefore, there are only six Use cases: 
+In this Client-Server game, the client is very limited in what they can do. Therefore, there are only five Use cases: 
 
 * Start Game
   - The Game will send the Server a signal to start the count down to commence the game
