@@ -41,10 +41,6 @@ For 'Chase' mode, each ghosts is assigned a target player and will attempt to ca
 
 There are four types of ghosts in Pac-man, (Blinky, Pinky, Inky & Clyde) and these ghosts spend their entire time traversing the game map. However, how they traverse the map greatly depends on the server’s ghosts setting. There are three different settings that change randomly throughout the course of the game and they are “Scatter”, “Go Home” and “Chase”. When the ghost setting is set to “Scatter”, all ghosts randomly moves throughout the map, not aiming for any location or player, but randomly going in any available directions. 
 
-<p align="center">
-<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/Github%20Wiki/ghostHome.png?raw=true">
-</p>
-
 However, when the ghost setting is set to “Chase”, then each ghost behaves in their own unique way and take on different strategies to eliminate their target. They will randomly lock onto a player and chase that player until the setting is changed or until that player has been removed. If a player being chased by a ghost is removed, it will randomly chase another player and the pursuit continues. What is amazing about their unique method of pursuing a player is that they all use the same search algorithm, A*, to find their target. For this game, the ghost behavior in “Chase” will be slightly different from the classic game to ensure a better game experience for the player. This game doesn’t only have four ghosts, but multiple numbers of the same ghosts. So, to prevent the ghosts constantly following behind Pac-man in this enlarged map, the original ghosts AI will be altered for most of the ghosts.
 
 ###### Blinky
