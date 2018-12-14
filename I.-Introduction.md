@@ -55,6 +55,10 @@ In the classic Game of Pac-man Inky, the blue ghost, chases the targeted player 
 </p>
 In the classic game, Clyde, the orange ghost, will chase Pac-man the same way Blinky does until Pac-man is within a certain range of Pac-man, then it will run towards home and try again once it’s out of range. For a ghost to have this kind of such inconsistency on such a large maze will mean you’ll literally have to just. On this enlarged map, the players would never have to worry about Clyde, because it will rare for the players to entrapped by Clyde or simply impossible. So, to accommodate, Clyde looks at all the nodes that are within 6 blocks of the target Pac-man and then randomly choose a node and pursues. Often this will result with Clyde going to bizarre locations on that map, but at times it will provide additional support in entrapping the target player. 
 
+<p align="center">
+<img align-text="center" src="https://github.com/youngj25/Three.js-PacMania/blob/master/Images/Github%20Wiki/sections.png?raw=true">
+</p>
+
 All four of these Ghosts uses the A* algorithm to eliminate their selected targets in their very own unique way. 
 
 Ghost Additional Information Source: http://gameinternals.com/post/2072558330/understanding-pac-man-ghost-behavior
